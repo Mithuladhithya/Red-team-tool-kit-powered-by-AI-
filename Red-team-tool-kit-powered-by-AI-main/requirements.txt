@@ -1,0 +1,5 @@
+Flask
+pytest
+PyYAML==6.0.1
+rich==13.7.1
+psutil==5.9.8
